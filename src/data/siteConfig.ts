@@ -262,6 +262,7 @@ export interface SafetyRequirementItem {
   tagline: string;
   description: string;
   image: string;
+  imageAlt?: string;
   suitability: string;
   recommendedService: string;
   recommendedSlug: string;
@@ -270,33 +271,36 @@ export interface SafetyRequirementItem {
 export const safetyRequirementsData: SafetyRequirementItem[] = [
   {
     id: "children-safety",
-    title: "Children & Toddler Safety",
-    tagline: "Balcony & Stairwell Fall Prevention",
+    title: "Child Safety Nets & Balcony Fall Protection in Bangalore",
+    tagline: "Certified Toddler & Child Fall Prevention",
     description:
-      "High-rise balconies and open stair voids present acute fall risks for energetic toddlers. Precision 2-inch pitch invisible grills and high-density safety netting create an unbreachable protective barrier without closing off natural outdoor light.",
+      "High-rise balconies and open stair voids present acute fall risks for energetic toddlers in Bangalore apartments. Precision 2-inch pitch invisible grills and certified child safety nets create an unbreachable protective barrier without closing off natural outdoor light.",
     image: "/images/services/benefits/safety-nets/sn-child-pet-security.jpg",
+    imageAlt: "Child safety net installation on high-rise apartment balcony in Bangalore",
     suitability: "High-Rise Apartments, Duplex Stairwells, Villa Mezzanines",
     recommendedService: "Invisible Grills & Balcony Safety Nets",
     recommendedSlug: "invisible-grills",
   },
   {
     id: "pet-safety",
-    title: "Pet Safety (Cats & Dogs)",
-    tagline: "Balustrade & Railing Gap Security",
+    title: "Pet Safety Nets for Balconies & Windows",
+    tagline: "Balustrade & Railing Gap Security for Cats & Dogs",
     description:
-      "Household cats and dogs can slip through wide railing spindles or jump towards birds on outer ledges. Non-invasive knotted polymer netting and slim stainless cables close balustrade voids reliably while preserving fresh outdoor breeze.",
+      "Household cats and dogs can slip through wide railing spindles or jump towards birds on outer ledges. Non-invasive knotted polymer netting and slim stainless cables close balustrade voids reliably while preserving fresh outdoor breeze across Bangalore homes.",
     image: "/images/services/safety-nets-desktop.webp",
+    imageAlt: "Pet safety net preventing pets and cats from slipping through balcony railings in Bangalore",
     suitability: "Balcony Railings, Terrace Parapets, Sliding Window Louvers",
     recommendedService: "Balcony Safety Nets",
     recommendedSlug: "safety-nets",
   },
   {
     id: "high-rise-balcony",
-    title: "High-Rise Balcony Protection",
+    title: "High-Rise Balcony Safety Nets & Invisible Grills",
     tagline: "Full-Height Structural Perimeter Barriers",
     description:
-      "Upper-floor apartment balconies face severe wind exposure and elevated slip dangers. Full-height ceiling-to-railing tensioned invisible grills deliver robust accidental fall protection without blocking panoramic skyline views.",
+      "Upper-floor apartment balconies across Bangalore face severe wind exposure and elevated slip dangers. Full-height ceiling-to-railing tensioned invisible grills and balcony safety nets deliver robust accidental fall protection without blocking panoramic skyline views.",
     image: "/images/services/invisible-grills-desktop.webp",
+    imageAlt: "Full-height vertical invisible grills installed on high-rise condominium balcony in Bangalore",
     suitability: "Floors 4 to 30+, Luxury Condominiums, Penthouses",
     recommendedService: "Invisible Grills",
     recommendedSlug: "invisible-grills",
@@ -308,28 +312,31 @@ export const safetyRequirementsData: SafetyRequirementItem[] = [
     description:
       "French sliding windows and low-sill bedroom openings require slimline fall security that allows natural cross-ventilation 24/7 while preserving quick emergency fire egress capability with standard wire cutters.",
     image: "/images/services/benefits/invisible-grills/ig-skyline-view.jpg",
+    imageAlt: "Sliding window invisible grill installation providing child fall protection and ventilation in Bangalore",
     suitability: "Sliding Glass Windows, Bedroom French Openings",
     recommendedService: "Window Invisible Grills",
     recommendedSlug: "invisible-grills",
   },
   {
     id: "pigeon-hygiene",
-    title: "Pigeon & Bird Hygiene Protection",
+    title: "Pigeon Safety Nets & Bird Deterrence in Bangalore",
     tagline: "Ending Acidic Droppings, Mites & Health Risks",
     description:
-      "Pigeons nesting on apartment balconies introduce fungal spores, foul odors, and acidic droppings that corrode AC units. Discreet translucent nets and stainless spikes humanely deny perching access without harming birds.",
+      "Pigeons nesting on apartment balconies in Bangalore introduce fungal spores, foul odors, and acidic droppings that corrode AC units. Discreet translucent pigeon safety nets and stainless spikes humanely deny perching access without harming birds.",
     image: "/images/services/pigeon-safety-nets-desktop.webp",
+    imageAlt: "Discreet translucent pigeon safety nets installed on utility balcony in Bangalore",
     suitability: "Balconies, Utility Areas, Window AC Ledges",
     recommendedService: "Pigeon Safety Nets & Bird Spikes",
     recommendedSlug: "pigeon-safety-nets",
   },
   {
     id: "sports-turf",
-    title: "Sports & Turf Facility Enclosures",
+    title: "Sports Nets & Cricket Practice Turfs in Bangalore",
     tagline: "Heavy-Impact Ball Containment Solutions",
     description:
-      "Cricket practice batting cages and community multi-sport turfs require high-tenacity braided cords engineered to absorb high-velocity leather cricket balls, preventing injury and damage to surrounding properties.",
+      "Cricket practice batting cages and community multi-sport turfs across Bangalore require high-tenacity braided cords engineered to absorb high-velocity leather cricket balls, preventing injury and damage to surrounding properties.",
     image: "/images/services/sports-nets-desktop.webp",
+    imageAlt: "Heavy-impact sports netting enclosure installed on rooftop turf facility in Bangalore",
     suitability: "Rooftop Turfs, Cricket Pitches, School Grounds",
     recommendedService: "Sports Nets",
     recommendedSlug: "sports-nets",
@@ -341,6 +348,7 @@ export const safetyRequirementsData: SafetyRequirementItem[] = [
     description:
       "Modern Bangalore apartment associations strictly prohibit heavy exterior iron grilles that alter building facades. Slimline stainless steel invisible grills and neutral mesh integrate seamlessly, meeting strict society bylaws.",
     image: "/images/services/benefits/invisible-grills/ig-community-compliance.jpg",
+    imageAlt: "Society-compliant invisible grill installation on gated apartment community balcony in Bangalore",
     suitability: "Gated Societies, Residential Condominiums, RWAs",
     recommendedService: "Invisible Grills",
     recommendedSlug: "invisible-grills",
@@ -352,6 +360,7 @@ export const safetyRequirementsData: SafetyRequirementItem[] = [
     description:
       "Multi-story commercial atriums, plumbing duct shafts, and warehouse roofs require engineered perimeter nets and anti-perch strips to prevent maintenance falls and bird infestation across high-traffic facilities.",
     image: "/images/details/detail-cable-tensioner.webp",
+    imageAlt: "Industrial duct safety net and atrium fall arrest barrier installation in Bangalore",
     suitability: "Tech Parks, Commercial Towers, Hospitals, Warehouses",
     recommendedService: "Duct Safety Nets & Spikes",
     recommendedSlug: "safety-nets",

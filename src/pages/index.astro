@@ -25,19 +25,34 @@ import GallerySection from "@components/home/GallerySection.astro";
 import ReviewsRatingSection from "@components/home/ReviewsRatingSection.astro";
 import ServiceAreasSection from "@components/home/ServiceAreasSection.astro";
 import WarrantySection from "@components/home/WarrantySection.astro";
+import FaqSection from "@components/home/FaqSection.astro";
 import QuoteCtaSection from "@components/home/QuoteCtaSection.astro";
 import { siteConfig } from "@data/siteConfig";
+import { faqData } from "@data/homeData";
 
-const seoTitle = `${siteConfig.name} in Bangalore`;
+const seoTitle = "Safety Nets & Invisible Grills in Bangalore | MMR Safety";
 const seoDescription =
-  "Bangalore's specialist for 316 marine stainless steel invisible grills, balcony safety nets, pigeon nets & cloth hangers. Free on-site inspection across Bengaluru.";
+  "MMR Safety provides certified balcony safety nets, invisible grills, pigeon safety nets & child safety nets in Bangalore. Get a free on-site quote today.";
 
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: siteConfig.name,
-  alternateName: "MMR Safety",
+  name: "MMR Safety Nets and Invisible Grills",
+  alternateName: ["MMR Safety", "Safety Nets Bangalore"],
   url: siteConfig.url,
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqData.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
 };
 
 const localBusinessSchema = {
@@ -134,6 +149,7 @@ const localBusinessSchema = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   </Fragment>
 
   <!-- 1. Hero Section with 3D Perspective Balcony Visual -->
@@ -160,6 +176,9 @@ const localBusinessSchema = {
   <!-- 9c. Customer Ratings & Verified Reviews (4.9 Stars, 1,280+ Reviews, Schema.org) -->
   <ReviewsRatingSection />
 
-  <!-- 10. Free On-Site Safety Inspection Booking Form -->
+  <!-- 10. Frequently Asked Questions Section -->
+  <FaqSection />
+
+  <!-- 11. Free On-Site Safety Inspection Booking Form -->
   <QuoteCtaSection />
 </PageLayout>

@@ -29,7 +29,7 @@
       </span>
 
       <h2 id="comparison-heading" class="heading-section mt-2 text-xl sm:text-2xl lg:text-3xl font-extrabold text-[var(--color-primary-navy)] tracking-tight">
-        Before vs After <span class="text-[var(--color-sky-blue-dark)]">Installation</span>
+        Before vs After Balcony Safety Installation in Bangalore
       </h2>
 
       <!-- Solution Selector Tabs -->
@@ -73,7 +73,8 @@
         <img
           id="comparison-after-img"
           src="/images/comparison/after-invisible-grills.jpg"
-          alt="After MMR Invisible Grills Installation: Clean, Safe Luxury Balcony"
+          alt="Invisible grill installation for apartment balconies in Bangalore - clean, safe luxury balcony view"
+          title="Invisible grill installation for apartment balconies in Bangalore"
           width="1200"
           height="675"
           class="absolute inset-0 h-full w-full object-cover select-none pointer-events-none transition-opacity duration-300"
@@ -100,7 +101,8 @@
           <img
             id="comparison-before-img"
             src="/images/comparison/before-pigeon-problem.jpg"
-            alt="Before Installation: Multiple Pigeons Menace and Mess on Balcony"
+            alt="Pigeon menace problem on open apartment balcony before safety net installation in Bangalore"
+            title="Pigeon problem on balcony before MMR Safety installation in Bangalore"
             width="1200"
             height="675"
             class="absolute inset-0 h-full w-full object-cover select-none pointer-events-none"
@@ -172,6 +174,7 @@
     afterImg: string;
     afterBadge: string;
     afterCardTitle: string;
+    afterAlt: string;
   }
 
   const solutions: Record<string, SolutionData> = {
@@ -179,11 +182,13 @@
       afterImg: "/images/comparison/after-invisible-grills.jpg",
       afterBadge: "AFTER: MMR Invisible Grills",
       afterCardTitle: "After: MMR Invisible Grills",
+      afterAlt: "Invisible grill installation for apartment balconies in Bangalore - clean, safe luxury balcony view",
     },
     nets: {
       afterImg: "/images/comparison/after-safety-nets.jpg",
       afterBadge: "AFTER: MMR Pigeon Safety Nets",
       afterCardTitle: "After: MMR Safety Nets",
+      afterAlt: "Balcony safety net installation in Bangalore by MMR Safety - certified child fall protection",
     }
   };
 
@@ -298,7 +303,10 @@
         btn.classList.remove("bg-slate-50", "text-slate-700", "border-slate-200");
         btn.setAttribute("aria-pressed", "true");
 
-        if (afterImg) afterImg.src = data.afterImg;
+        if (afterImg) {
+          afterImg.src = data.afterImg;
+          afterImg.alt = data.afterAlt;
+        }
         if (badgeAfter) badgeAfter.textContent = data.afterBadge;
         if (cardAfterTitle) cardAfterTitle.textContent = data.afterCardTitle;
       });

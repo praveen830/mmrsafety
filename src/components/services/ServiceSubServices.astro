@@ -89,6 +89,7 @@ const phoneUrl = getPhoneUrl();
                   <img
                     src={sub.image}
                     alt={sub.imageAlt}
+                    title={`${sub.title} — MMR Safety Bangalore`}
                     width="600"
                     height="375"
                     class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
@@ -218,11 +219,14 @@ const phoneUrl = getPhoneUrl();
         <div class="relative w-full aspect-[4/9] max-h-[50vh] sm:max-h-[460px] overflow-hidden rounded-2xl bg-slate-950 border border-[var(--color-border)] shadow-md">
           <img
             id="subservice-modal-image"
-            src=""
-            alt="MMR Safety Sub-service Variation Specification Preview"
+            src="/images/mobile/invisible-grills.webp"
+            alt="MMR Safety Sub-service Variation Specification Preview in Bangalore"
+            title="MMR Safety Sub-service Specification Preview"
             width="1200"
             height="800"
             class="h-full w-full object-cover transition-transform duration-500 hover:scale-103"
+            loading="lazy"
+            decoding="async"
           />
           <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
           

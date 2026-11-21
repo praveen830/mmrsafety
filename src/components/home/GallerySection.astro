@@ -43,10 +43,10 @@ const defaultWhatsAppUrl = getWhatsAppUrl("Hello MMR Safety, I would like to enq
         Architectural Installation Showcase
       </span>
       <h2 id="projects-heading" class="heading-section mt-3 text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[var(--color-primary-navy)]">
-        Engineered for High-Rise Apartments &amp; Modern Homes
+        Safety Nets &amp; Invisible Grills Installation Projects in Bangalore
       </h2>
       <p class="mt-4 text-base sm:text-lg text-[var(--color-muted-text)] leading-relaxed">
-        Explore verified installation layouts across all six MMR safety systems — precision stainless steel invisible grills, certified balcony safety nets, translucent bird barriers, sports turf enclosures, ceiling cloth hangers, and humane bird spikes.
+        Explore verified safety net and invisible grill installation projects across high-rise apartments and residential communities in Bangalore. We specialize in balcony safety nets, child fall protection, translucent pigeon netting, and marine-grade stainless steel invisible grills.
       </p>
     </div>
 
@@ -92,7 +92,8 @@ const defaultWhatsAppUrl = getWhatsAppUrl("Hello MMR Safety, I would like to enq
             <div class="relative aspect-4/3 w-full overflow-hidden bg-[var(--color-soft-bg)]">
               <img
                 src={project.image}
-                alt={`${project.title} - ${project.type}`}
+                alt={project.imageAlt || `${project.title} - ${project.type} installation in Bangalore by MMR Safety`}
+                title={`${project.title} (${project.type}) — Bangalore`}
                 width="1200"
                 height="900"
                 class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-106 cursor-pointer gallery-trigger-img"

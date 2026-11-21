@@ -56,7 +56,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/invisible-grills.webp",
     imageMobile: "/images/mobile/invisible-grills.webp",
     imageAlt:
-      "Luxury high-rise apartment balcony fitted with vertical stainless steel invisible grill safety cables overlooking city skyline",
+      "Invisible grill installation for apartment balconies in Bangalore with 316 stainless steel cables",
     specBadges: ["316 Stainless Steel Core", "98% Open Skyline View", "Child & Pet Security"],
   },
   {
@@ -75,7 +75,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/invisible-grills.webp",
     imageMobile: "/images/mobile/invisible-grills.webp",
     imageAlt:
-      "Modern luxury apartment balcony with vertical invisible grill cables overlooking skyline",
+      "Vertical invisible grill safety system installed on modern high-rise balcony in Bangalore",
     specBadges: ["Corrosion-Proof Coating", "Emergency Fire Egress", "Zero Maintenance"],
   },
   {
@@ -94,7 +94,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/safety-nets.webp",
     imageMobile: "/images/mobile/safety-nets.webp",
     imageAlt:
-      "Residential balcony fall protection safety net installation overlooking green city view",
+      "Balcony safety net installation in Bangalore by MMR Safety for child and pet fall protection",
     specBadges: ["High-Tensile Polymer Mesh", "UV-Treated Endurance", "Clean Non-Invasive Anchors"],
   },
   {
@@ -113,7 +113,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/pigeon-safety-nets.webp",
     imageMobile: "/images/mobile/pigeon-safety-nets.webp",
     imageAlt:
-      "Apartment balcony protected by translucent pigeon safety net with birds deterred on exterior ledge",
+      "Pigeon protection net installation in Bangalore keeping apartment balconies bird-free and hygienic",
     specBadges: ["Translucent Monofilament", "Eliminates Mites & Odor", "100% Daylight & Airflow"],
   },
   {
@@ -132,7 +132,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/sports-nets.webp",
     imageMobile: "/images/mobile/sports-nets.webp",
     imageAlt:
-      "Professional outdoor cricket practice turf enclosure with heavy-duty safety sports netting",
+      "Outdoor cricket practice turf enclosure with heavy-duty sports safety nets in Bangalore",
     specBadges: ["High-Velocity Impact Cords", "Reinforced Border Ropes", "All-Weather UV Treatment"],
   },
   {
@@ -151,7 +151,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/cloth-hangers.webp",
     imageMobile: "/images/mobile/cloth-hangers.webp",
     imageAlt:
-      "Ceiling-mounted stainless steel pulley cloth drying hanger installed in a modern apartment balcony",
+      "Ceiling-mounted stainless steel pulley cloth drying hanger installation for Bangalore balconies",
     specBadges: ["Independent Pulley Operation", "Rustproof SS Tubes", "Frees Up Floor Space"],
   },
   {
@@ -170,7 +170,7 @@ export const heroSlidesData: HeroSlideItem[] = [
     imageDesktop: "/images/desktop/bird-spikes.webp",
     imageMobile: "/images/mobile/bird-spikes.webp",
     imageAlt:
-      "Close-up of stainless steel anti-perch bird spikes installed on building parapet wall ledge",
+      "Stainless steel anti-perch bird spikes installed along apartment parapet wall ledge in Bangalore",
     specBadges: ["Humane Deterrence", "Flexible Polycarbonate Base", "Zero Maintenance"],
   },
 ];
@@ -204,6 +204,7 @@ export interface ProjectItem {
   description: string;
   type: string;
   image: string;
+  imageAlt?: string;
   tag: string;
   specs: string[];
   locationPlaceholder?: string;
@@ -213,8 +214,8 @@ export const servicesData: ServiceItem[] = [
   {
     id: "invisible-grills",
     name: "Invisible Grills",
-    tagline: "Clear Views & Fall Protection",
-    description: "High-tensile 316 marine-grade stainless steel cables providing certified accidental fall protection for apartment balconies and windows across Bangalore, maintaining 99% open skyline views.",
+    tagline: "Invisible Grills in Bangalore • 99% Clear Views",
+    description: "High-tensile 316 marine-grade stainless steel invisible grills in Bangalore for modern balconies and windows. Engineered for accidental fall protection, child safety, and pet security while preserving 99% open skyline views.",
     features: [
       "High-tensile stainless steel vertical cables",
       "Maintains natural daylight and open ventilation",
@@ -224,16 +225,16 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/invisible-grills.webp",
     imageDesktop: "/images/desktop/invisible-grills.webp",
     imageMobile: "/images/mobile/invisible-grills.webp",
-    imageAlt: "Modern luxury high-rise apartment balcony fitted with vertical stainless steel invisible grill safety cables overlooking city skyline",
-    altText: "Modern luxury high-rise apartment balcony fitted with vertical stainless steel invisible grill safety cables overlooking city skyline",
+    imageAlt: "Invisible grill installation in Bangalore for high-rise apartment balconies and open windows",
+    altText: "Invisible grill installation in Bangalore for high-rise apartment balconies and open windows",
     badge: "Popular Choice",
     href: "/services/invisible-grills/",
   },
   {
     id: "safety-nets",
-    name: "Safety Nets",
-    tagline: "Child & Pet Fall Safety",
-    description: "UV-stabilized heavy-duty polymer safety netting engineered for apartment balconies, stairwells, and shafts. Prevents accidental child and pet falls with solid concrete perimeter anchoring.",
+    name: "Balcony Safety Nets",
+    tagline: "Balcony & Child Safety Nets in Bangalore",
+    description: "Heavy-duty UV-stabilized balcony safety nets in Bangalore engineered for high-rise apartments, open stairwells, and ducts. Provides reliable child safety nets and pet protection with certified concrete anchor fixings.",
     features: [
       "Weather-resistant UV-stabilized polymer mesh",
       "Custom-fitted to unique architectural openings",
@@ -243,15 +244,16 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/safety-nets.webp",
     imageDesktop: "/images/desktop/safety-nets.webp",
     imageMobile: "/images/mobile/safety-nets.webp",
-    imageAlt: "Residential balcony fall protection safety net installation overlooking green city view",
-    altText: "Residential balcony fall protection safety net installation overlooking green city view",
+    imageAlt: "Balcony safety net installation in Bangalore by MMR Safety for child and pet fall protection",
+    altText: "Balcony safety nets in Bangalore with durable UV-treated polymer mesh and perimeter anchors",
+    badge: "Child Safe",
     href: "/services/safety-nets/",
   },
   {
     id: "pigeon-safety-nets",
     name: "Pigeon Safety Nets",
-    tagline: "Bird-Free Clean Balconies",
-    description: "Discreet translucent monofilament netting that keeps balconies bird-free and hygienic without harming pigeons or blocking breeze. 100% weather-resistant across Bengaluru high-rises.",
+    tagline: "Pigeon Safety Nets in Bangalore • Bird-Free",
+    description: "Discreet translucent pigeon safety nets in Bangalore for residential balconies, AC ledges, and utility shafts. Keeps your home clean and hygienic without harming birds or restricting fresh natural airflow.",
     features: [
       "Translucent finish that blends into the background",
       "Humane bird deterrence without injury",
@@ -261,16 +263,16 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/pigeon-safety-nets.webp",
     imageDesktop: "/images/desktop/pigeon-safety-nets.webp",
     imageMobile: "/images/mobile/pigeon-safety-nets.webp",
-    imageAlt: "Apartment balcony protected by translucent pigeon safety net with birds deterred on exterior ledge",
-    altText: "Apartment balcony protected by translucent pigeon safety net with birds deterred on exterior ledge",
+    imageAlt: "Pigeon protection net installation in Bangalore keeping apartment balconies bird-free and hygienic",
+    altText: "Translucent pigeon safety nets installed on apartment balcony and utility duct in Bangalore",
     badge: "High Demand",
     href: "/services/pigeon-safety-nets/",
   },
   {
     id: "sports-nets",
     name: "Sports Nets",
-    tagline: "Ball Containment Enclosures",
-    description: "High-impact braided sports netting for cricket practice pitches, terrace play arenas, and sports clubhouses. Heavy-duty shock absorption built for high-velocity ball impacts.",
+    tagline: "Sports Nets in Bangalore • Cricket Turf Cages",
+    description: "High-impact braided sports nets in Bangalore for cricket practice pitches, terrace sports enclosures, and school grounds. Built with heavy-duty shock-absorbing mesh engineered for high-velocity ball containment.",
     features: [
       "High-impact cord strength for high-velocity balls",
       "Custom height, width, and cage enclosures",
@@ -280,15 +282,16 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/sports-nets.webp",
     imageDesktop: "/images/desktop/sports-nets.webp",
     imageMobile: "/images/mobile/sports-nets.webp",
-    imageAlt: "Professional outdoor cricket practice turf enclosure with heavy-duty safety sports netting",
-    altText: "Professional outdoor cricket practice turf enclosure with heavy-duty safety sports netting",
+    imageAlt: "Outdoor cricket practice turf enclosure with heavy-duty sports safety nets in Bangalore",
+    altText: "High-impact sports nets and cricket practice batting cage installation in Bangalore",
+    badge: "High Impact",
     href: "/services/sports-nets/",
   },
   {
     id: "cloth-hangers",
-    name: "Cloth Hangers",
-    tagline: "Ceiling Space Savers",
-    description: "Ceiling-mounted stainless steel drying pipes with smooth dual-pulley mechanics. Effortlessly lowers to chest height and hoists laundry overhead, freeing up 100% of your balcony floor.",
+    name: "Ceiling Cloth Hangers",
+    tagline: "Ceiling Cloth Drying Hangers in Bangalore",
+    description: "Ceiling-mounted stainless steel cloth drying hangers in Bangalore featuring smooth dual-pulley mechanisms. Effortlessly lower to chest height and hoist laundry overhead to reclaim 100% of your balcony floor.",
     features: [
       "Individual pipe pulley lowering mechanism",
       "Rust-resistant stainless steel construction",
@@ -298,15 +301,16 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/cloth-hangers.webp",
     imageDesktop: "/images/desktop/cloth-hangers.webp",
     imageMobile: "/images/mobile/cloth-hangers.webp",
-    imageAlt: "Ceiling-mounted stainless steel pulley cloth drying hanger installed in a modern apartment balcony",
-    altText: "Ceiling-mounted stainless steel pulley cloth drying hanger installed in a modern apartment balcony",
+    imageAlt: "Ceiling-mounted stainless steel pulley cloth drying hanger installation for Bangalore balconies",
+    altText: "Ceiling cloth drying hanger system with smooth individual pulleys for Bangalore apartments",
+    badge: "Space Saver",
     href: "/services/cloth-hangers/",
   },
   {
     id: "bird-spikes",
     name: "Bird Spikes",
-    tagline: "Anti-Perch Ledge Protection",
-    description: "High-durability stainless steel anti-perch spike strips on flexible polycarbonate bases. Humane, zero-maintenance deterrence for window sills, parapet ledges, and AC outdoor compressors.",
+    tagline: "Bird Spikes in Bangalore • Ledge Protection",
+    description: "Corrosion-resistant stainless steel bird spikes in Bangalore mounted on flexible UV-stabilized polycarbonate bases. Humane, zero-maintenance anti-perch protection for parapet ledges, window sills, and AC units.",
     features: [
       "Humane, non-harmful bird perching deterrent",
       "Weatherproof polycarbonate base with flexible curvature",
@@ -316,8 +320,9 @@ export const servicesData: ServiceItem[] = [
     image: "/images/desktop/bird-spikes.webp",
     imageDesktop: "/images/desktop/bird-spikes.webp",
     imageMobile: "/images/mobile/bird-spikes.webp",
-    imageAlt: "Close-up of stainless steel anti-perch bird spikes installed on building parapet wall ledge",
-    altText: "Close-up of stainless steel anti-perch bird spikes installed on building parapet wall ledge",
+    imageAlt: "Stainless steel anti-perch bird spikes installed along apartment parapet wall ledge in Bangalore",
+    altText: "Humane stainless steel bird spikes mounted on window sills and AC ledges in Bangalore",
+    badge: "100% Humane",
     href: "/services/bird-spikes/",
   },
 ];
@@ -400,46 +405,58 @@ export const processSteps: ProcessStep[] = [
 
 export const faqData: FaqItem[] = [
   {
-    category: "General",
-    question: "How visible are invisible grills from a short distance?",
+    category: "Balcony Safety",
+    question: "What are balcony safety nets?",
     answer:
-      "Invisible grills utilize ultra-slim, high-tensile stainless steel cables. From a short distance, they blend into the skyline, preserving an open panoramic view while maintaining structural barrier protection.",
+      "Balcony safety nets are high-tenacity, UV-stabilized polymer mesh barriers engineered to enclose open apartment balconies, utility areas, and terraces. Fixed securely along the ceiling slab, sidewalls, and railing base using corrosion-resistant stainless steel anchor hooks, they create a dependable physical boundary that prevents accidental falls of children, pets, or household objects while allowing natural daylight and fresh breeze to circulate freely.",
   },
   {
-    category: "Safety",
-    question: "Can invisible grills prevent children and pets from falling?",
+    category: "High-Rise Safety",
+    question: "Are safety nets suitable for high-rise apartments?",
     answer:
-      "Yes. Invisible grills are engineered specifically to prevent accidental falls. The cables are spaced closely and tensioned firmly, preventing children, toddlers, and household pets from slipping through.",
+      "Yes. Safety nets are specifically engineered for high-rise residential apartments and multi-story condominiums. Upper floors face elevated wind pressure, sudden monsoon gusts, and severe accidental fall risks. MMR Safety installs heavy-duty, heat-set knotted polymer netting with reinforced perimeter border ropes that withstand intense outdoor elements without sagging, unraveling, or becoming brittle from prolonged tropical sunlight.",
   },
   {
-    category: "Installation",
-    question: "How long does a typical balcony installation take?",
+    category: "Invisible Grills",
+    question: "What are invisible grills?",
     answer:
-      "A standard residential balcony installation usually takes a few hours depending on the linear footage and wall substrate. Our technicians work cleanly and efficiently to complete installation with minimal disruption.",
+      "Invisible grills are a modern architectural safety system crafted from high-tensile 316 marine-grade stainless steel cables spaced at 2-inch or 3-inch intervals. Anchored into structural extruded aluminum track profiles with mechanical tensioners, they deliver certified accidental fall protection while remaining virtually invisible from a short distance, preserving 99% of your panoramic skyline view without violating gated community society bylaws.",
   },
   {
-    category: "General",
-    question: "Do safety nets and invisible grills block natural breeze or sunlight?",
+    category: "Child & Pet Safety",
+    question: "Are invisible grills suitable for children and pets?",
     answer:
-      "Not at all. Unlike heavy iron grilles or solid enclosures that restrict ventilation, invisible grills and high-density safety nets allow unrestricted natural airflow and sunlight into your home.",
-  },
-  {
-    category: "Safety",
-    question: "How are invisible grills handled during an emergency, such as a fire?",
-    answer:
-      "In the event of an emergency, invisible grill cables can be quickly cut using household wire cutters kept on hand, providing emergency egress that rigid welded iron bars cannot offer.",
+      "Yes. Invisible grills are exceptionally well-suited for families with energetic toddlers, children, and household pets. Each 316-grade stainless steel cable possesses high tensile breaking strength and is tensioned to prevent children from squeezing between gaps. For homes with pets or active toddlers, we recommend 2-inch pitch spacing with optional cross-stiffeners to minimize cable deflection, providing robust security with zero climbable horizontal footholds.",
   },
   {
     category: "Installation",
-    question: "Can these solutions be installed in rental apartments?",
+    question: "How long does safety net installation take?",
     answer:
-      "Yes. Safety nets and invisible grills require minimal drilling into concrete parapets and ceiling beams. Many apartment owners and tenant associations prefer invisible grills over bulky iron grilles because they preserve the architectural uniformity of the building facade.",
+      "A standard residential balcony safety net installation typically takes between 1.5 to 3 hours, depending on the balcony span, opening shape, and wall substrate. Our technicians arrive equipped with dust-controlled drilling tools, install stainless steel perimeter anchor hooks at uniform 1-foot intervals, custom-cut and bind the net, and perform pull-testing to ensure proper tension before handover.",
   },
   {
-    category: "General",
-    question: "What maintenance is required for invisible grills and safety nets?",
+    category: "Bird Protection",
+    question: "How do pigeon safety nets protect balconies?",
     answer:
-      "Maintenance is minimal. Stainless steel cables can simply be wiped down with a damp cloth occasionally to remove airborne dust. Safety nets require no routine servicing and can be rinsed with water if exposed to dust.",
+      "Pigeon safety nets utilize discreet, translucent monofilament mesh with tailored 25mm to 30mm square apertures that humanely deny birds access to your balcony, AC outdoor compressor ledges, and utility ducts. By creating a continuous zero-gap perimeter seal, they permanently prevent pigeons from roosting, nesting, and depositing acidic droppings, foul odors, and allergen-carrying mites without restricting natural airflow, light, or outdoor visibility.",
+  },
+  {
+    category: "Recommendations",
+    question: "Which safety net is suitable for apartment balconies?",
+    answer:
+      "The ideal safety net depends on your primary safety objective: For child and pet fall protection, we recommend 0.8mm to 1.0mm thickness high-density polyethylene (HDPE) knotted square mesh nets with secure perimeter border ropes, or 316-grade stainless steel invisible grills. For pigeon and bird menace, we recommend fine-aperture translucent monofilament bird nets that blend invisibly against the building exterior. During our free on-site survey, our technician inspects your balcony layout and demonstrates physical material samples to help you choose the best configuration.",
+  },
+  {
+    category: "Free Quote",
+    question: "How can customers request a free quotation?",
+    answer:
+      "Requesting a free quotation is simple and completely obligation-free. You can call or WhatsApp our technical team at +91 6304433505, submit the online enquiry form on our website, or schedule an on-site consultation. A technician visits your home at a convenient time, takes accurate laser measurements, shows physical wire and net samples, and provides a clear, transparent upfront estimate with zero hidden charges.",
+  },
+  {
+    category: "Service Areas",
+    question: "What areas does MMR Safety serve?",
+    answer:
+      "MMR Safety provides prompt doorstep measurement, inspection, and professional installation across all major residential zones in Bangalore, Karnataka. Our mobile technical teams actively serve Whitefield, Electronic City, Sarjapur Road, Bellandur, HSR Layout, Marathahalli, Koramangala, Indiranagar, Hebbal, Thanisandra, JP Nagar, Kanakapura Road, Bannerghatta Road, Yelahanka, Malleshwaram, and surrounding apartment communities. Same-day site visits are frequently available upon request.",
   },
 ];
 
@@ -454,6 +471,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Vertical marine-grade 316 stainless steel cable system anchored under calibrated tension along balcony balustrades, maintaining 98% open panoramic views.",
     type: "Invisible Grills",
     image: "/images/services/subservices/invisible-grills/ig-balcony-invisible-grills.jpg",
+    imageAlt: "Full-height vertical invisible grill installation on luxury apartment balcony in Bangalore",
     tag: "Showcase Configuration",
     specs: ["316 Stainless Steel Core", "2-Inch Safety Spacing", "Emergency Fire Egress"]
   },
@@ -466,6 +484,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Concealed-mount slimline aluminum track fitted into window reveals, preventing accidental falls while allowing natural daylight and cross-ventilation.",
     type: "Invisible Grills",
     image: "/images/services/benefits/invisible-grills/ig-window-system.jpg",
+    imageAlt: "Concealed aluminum profile window invisible grill guard installed in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Powder-Coated Track", "Tamper-Resistant Pins", "Sliding Window Friendly"]
   },
@@ -478,6 +497,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Close-pitch vertical cable arrangement with horizontal cross-stiffeners to prevent flex, engineered specifically for high-rise family homes.",
     type: "Invisible Grills",
     image: "/images/services/benefits/invisible-grills/ig-child-protection.jpg",
+    imageAlt: "Child-safe close-pitch invisible grills installed on balcony balustrade in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Anti-Flex Cross Stiffeners", "High Tensile Wire", "Child-Safe Calibrated Pitch"]
   },
@@ -492,6 +512,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Tightly anchored UV-stabilized virgin polymer safety net mesh safeguarding infants, toddlers, and household pets along exterior balcony railings.",
     type: "Safety Nets",
     image: "/images/projects/project-safety-nets.jpg",
+    imageAlt: "Balcony safety net installation in Bangalore by MMR Safety for residential fall protection",
     tag: "Showcase Configuration",
     specs: ["High-Tenacity HDPE Mesh", "Heat-Set Square Knots", "Stainless Anchor Hooks"]
   },
@@ -504,6 +525,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Calibrated micro-mesh fall protection barrier engineered to contain high impact loads while maintaining 100% natural balcony daylight and airflow.",
     type: "Safety Nets",
     image: "/images/services/benefits/safety-nets/sn-child-pet-security.jpg",
+    imageAlt: "Children and pet balcony safety net fall protection barrier in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Multi-Strand Polymer", "Weather-Resistant", "Non-Obstructive Mesh"]
   },
@@ -518,6 +540,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Virtually invisible polymer netting preventing pigeons and birds from roosting in balconies, eliminating droppings and respiratory health hazards.",
     type: "Pigeon Safety Nets",
     image: "/images/projects/project-pigeon-nets.jpg",
+    imageAlt: "Pigeon protection net installation in Bangalore for high-rise apartment balcony",
     tag: "Showcase Configuration",
     specs: ["Translucent Blending Mesh", "100% Humane Deterrent", "Zero Airflow Hindrance"]
   },
@@ -530,6 +553,7 @@ export const showcaseData: ProjectItem[] = [
     description: "High-durability netting barrier preventing pigeons from nesting on outdoor ledges, keeping balcony furniture and tiles completely spotless.",
     type: "Pigeon Safety Nets",
     image: "/images/services/benefits/pigeon-safety-nets/pn-pigeon-block.jpg",
+    imageAlt: "Balcony and AC outdoor compressor ledge pigeon protection netting in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Clean Outdoor Living", "Zero Roosting Footing", "Weatherproof Poly Cords"]
   },
@@ -544,6 +568,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Heavy-duty impact-absorbing cricket practice netting installed on structural steel poles with overhead net ceiling for high-velocity ball containment.",
     type: "Sports Nets",
     image: "/images/projects/project-sports-nets.jpg",
+    imageAlt: "Rooftop cricket practice net turf enclosure installation in Bangalore",
     tag: "Showcase Configuration",
     specs: ["High-Impact Ball Containment", "UV Outdoor Endurance", "Reinforced Border Cord"]
   },
@@ -556,6 +581,7 @@ export const showcaseData: ProjectItem[] = [
     description: "High-tensile sports arena netting engineered for turf pitches, sports clubs, and school grounds, preventing sports balls from exiting play zones.",
     type: "Sports Nets",
     image: "/images/desktop/sports-nets.webp",
+    imageAlt: "Multi-sport ground enclosure netting installed on community turf in Bangalore",
     tag: "Showcase Configuration",
     specs: ["All-Weather Outdoor Mesh", "Zero-Sag Tension Lines", "High-Impact Twine"]
   },
@@ -570,6 +596,7 @@ export const showcaseData: ProjectItem[] = [
     description: "High-grade stainless steel pipes individually lowered via smooth nylon dual-wheel ceiling pulleys, reclaiming 100% of valuable balcony floor space.",
     type: "Cloth Hangers",
     image: "/images/projects/project-cloth-hangers.jpg",
+    imageAlt: "Ceiling-mounted stainless steel pulley cloth drying hanger in Bangalore balcony",
     tag: "Showcase Configuration",
     specs: ["Grade 304/202 SS Pipes", "Dual-Wheel Nylon Pulleys", "High Load Capacity"]
   },
@@ -582,6 +609,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Space-saving accordion wall rack crafted from rustproof stainless steel, folding completely flush when not in use for utility areas and balconies.",
     type: "Cloth Hangers",
     image: "/images/services/subservices/cloth-hangers/ch-wall-mounted-cloth-hangers.jpg",
+    imageAlt: "Retractable stainless steel wall-mounted accordion laundry rack in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Fold-Flat Accordion Frame", "Rustproof Stainless Steel", "Space-Saving Compact Fit"]
   },
@@ -596,6 +624,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Blunted marine stainless steel wire prongs embedded in flexible polycarbonate bases, permanently preventing pigeons from perching on narrow architectural ledges.",
     type: "Bird Spikes",
     image: "/images/projects/project-bird-spikes.jpg",
+    imageAlt: "Parapet wall stainless steel anti-perch bird spikes installation in Bangalore",
     tag: "Showcase Configuration",
     specs: ["100% Humane Deterrent", "Marine-Grade SS Pins", "UV-Stabilized Base"]
   },
@@ -608,6 +637,7 @@ export const showcaseData: ProjectItem[] = [
     description: "Dense blunted stainless steel prongs mounted with weather-resistant adhesive across AC compressor tops and curved window sills without drilling.",
     type: "Bird Spikes",
     image: "/images/services/benefits/bird-spikes/bs-polycarb-base.jpg",
+    imageAlt: "AC outdoor compressor unit protected by polycarbonate base bird spikes in Bangalore",
     tag: "Showcase Configuration",
     specs: ["Zero-Drill Adhesive Mount", "AC Unit Top Protection", "Long-Term Weather Durability"]
   },

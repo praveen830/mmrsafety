@@ -100,9 +100,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/invisible-grills.webp",
     imageMobile: "/images/mobile/invisible-grills.webp",
     imageAlt:
-      "Modern luxury high-rise apartment balcony fitted with vertical stainless steel invisible grill safety cables overlooking city skyline",
+      "Invisible grill installation for apartment balconies in Bangalore with 316 stainless steel cables",
     altText:
-      "Modern luxury high-rise apartment balcony fitted with vertical stainless steel invisible grill safety cables overlooking city skyline",
+      "Invisible grill installation in Bangalore for high-rise apartment balconies and open windows",
     metaTitle:
       "Invisible Grills Installation in Bangalore | MMR Safety",
     metaDescription:
@@ -283,7 +283,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "High-tensile vertical wire system custom-tensioned for residential high-rise balconies, delivering complete fall safety without compromising natural light or airflow.",
         image: "/images/services/subservices/invisible-grills/ig-balcony-invisible-grills.jpg",
-        imageAlt: "Balcony Invisible Grills Installation Bengaluru",
+        imageAlt: "Balcony invisible grill installation in Bangalore for modern high-rise apartments by MMR Safety",
         suitability: [
           "High-Rise Balconies",
           "Railing Balustrades",
@@ -305,7 +305,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Full-perimeter marine-grade stainless steel cable barrier designed for open rooftop terraces, penthouse sit-outs, and sky decks, offering panoramic city vistas with total fall prevention.",
         image: "/images/services/subservices/invisible-grills/ig-terrace-invisible-grills.jpg",
-        imageAlt: "Terrace Invisible Grills Installation Bengaluru",
+        imageAlt: "Terrace invisible grill installation for open rooftop balconies in Bangalore",
         suitability: [
           "Rooftop Terraces",
           "Penthouse Sit-Outs",
@@ -327,7 +327,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Uniform architectural vertical cable aesthetic approved across Bangalore luxury apartment societies where traditional iron grills are strictly prohibited.",
         image: "/images/services/subservices/invisible-grills/ig-apartment-invisible-grills.jpg",
-        imageAlt: "Apartment Invisible Grills Bengaluru",
+        imageAlt: "Gated community apartment invisible grill installation in Bangalore compliant with society bylaws",
         suitability: [
           "Gated Apartment Societies",
           "Luxury Condominiums",
@@ -349,7 +349,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Architectural grade vertical stainless steel cables anchored seamlessly into concrete window jambs, offering 100% safety with zero visual obstruction.",
         image: "/images/services/subservices/invisible-grills/ig-window-invisible-grills.jpg",
-        imageAlt: "Window Invisible Grills Installation Bengaluru",
+        imageAlt: "Window invisible grill installation for sliding and casement windows in Bangalore",
         suitability: [
           "French Sliding Windows",
           "Casement Windows",
@@ -371,7 +371,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Architectural marine-grade stainless steel cable railing custom-anchored along interior stairs and duplex voids, eliminating accidental slip-and-fall hazards while elevating interior elegance.",
         image: "/images/services/subservices/invisible-grills/ig-staircase-invisible-grills.jpg",
-        imageAlt: "Staircase Invisible Grills Installation Bengaluru Duplex",
+        imageAlt: "Duplex staircase invisible grill installation for open void protection in Bangalore",
         suitability: [
           "Duplex Stair Balustrades",
           "Spiral & Cantilever Stairs",
@@ -414,9 +414,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/safety-nets.webp",
     imageMobile: "/images/mobile/safety-nets.webp",
     imageAlt:
-      "Residential balcony fall protection safety net installation overlooking green city view",
+      "Balcony safety net installation in Bangalore by MMR Safety for child and pet fall protection",
     altText:
-      "Residential balcony fall protection safety net installation overlooking green city view",
+      "Balcony safety nets in Bangalore with durable UV-treated polymer mesh and perimeter anchors",
     metaTitle:
       "Balcony Safety Nets Installation Bangalore | MMR Safety",
     metaDescription:
@@ -597,7 +597,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Custom-measured UV-treated knotted polymer netting secured from railing balustrades to ceiling slabs, protecting children and pets from catastrophic falls.",
         image: "/images/services/subservices/safety-nets/sn-balcony-safety-nets.jpg",
-        imageAlt: "Balcony Safety Nets Installation Bengaluru",
+        imageAlt: "Balcony safety net installation in Bangalore by MMR Safety for child and pet protection",
         suitability: [
           "High-Rise Balconies",
           "Parapet Openings",
@@ -619,7 +619,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Heavy-duty micro-aperture protective safety mesh specifically engineered to contain high impact loads while maintaining 100% natural balcony daylight and fresh airflow.",
         image: "/images/services/subservices/safety-nets/sn-children-safety-nets.jpg",
-        imageAlt: "Children Safety Nets Installation Bengaluru",
+        imageAlt: "Child safety net installation for apartment balconies in Bangalore with heavy-duty mesh",
         suitability: [
           "Toddler Play Balconies",
           "Pet Balconies",
@@ -641,7 +641,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Heavy-duty industrial green protective safety mesh installed around building scaffolding and multi-storey structures, containing falling debris and ensuring worker safety.",
         image: "/images/services/subservices/safety-nets/sn-construction-safety-nets.jpg",
-        imageAlt: "Construction Safety Nets Scaffolding Bengaluru",
+        imageAlt: "Construction safety net installation for building scaffolding and debris containment in Bangalore",
         suitability: [
           "Building Scaffolding",
           "Multi-Storey Facades",
@@ -663,7 +663,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Fitted tightly along external window perimeters without interrupting ventilation or window shutter movement, providing essential fall protection for upper floors.",
         image: "/images/services/subservices/safety-nets/sn-window-safety-nets.jpg",
-        imageAlt: "Window Safety Nets Installation Bengaluru",
+        imageAlt: "Window safety net installation for open sliding windows in Bangalore high-rise apartments",
         suitability: [
           "High-Floor Windows",
           "Open Sliding Windows",
@@ -685,7 +685,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Elegant protective safety net fitted along open railing spaces, central staircase voids, and spiral steps in duplex homes to eliminate accidental slip-and-fall hazards.",
         image: "/images/services/subservices/safety-nets/sn-staircase-safety-nets.jpg",
-        imageAlt: "Staircase Safety Nets Installation Bengaluru",
+        imageAlt: "Staircase safety net installation along central stairwell voids in Bangalore duplex homes",
         suitability: [
           "Duplex Stair Voids",
           "Spiral Staircases",
@@ -707,7 +707,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Full perimeter boundary safety netting installed along rooftop parapet edges and terrace boundaries, keeping kids and family members completely safe against high-altitude drops.",
         image: "/images/services/subservices/safety-nets/sn-terrace-safety-nets.jpg",
-        imageAlt: "Terrace Safety Nets Installation Bengaluru",
+        imageAlt: "Terrace safety net installation along rooftop parapet walls in Bangalore",
         suitability: [
           "Rooftop Terraces",
           "Penthouse Sit-Outs",
@@ -729,7 +729,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "High-tension water-safe pool net cover anchored securely along coping tiles, preventing accidental drownings while preserving pristine pool aesthetics and clear water views.",
         image: "/images/services/subservices/safety-nets/sn-swimming-pool-safety-nets.jpg",
-        imageAlt: "Swimming Pool Safety Nets Bengaluru",
+        imageAlt: "Swimming pool safety net cover installation for child drowning prevention in Bangalore",
         suitability: [
           "Residential Swimming Pools",
           "Villa Plunge Pools",
@@ -772,9 +772,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/pigeon-safety-nets.webp",
     imageMobile: "/images/mobile/pigeon-safety-nets.webp",
     imageAlt:
-      "Apartment balcony protected by translucent pigeon safety net with birds deterred on exterior ledge",
+      "Pigeon protection net installation in Bangalore keeping apartment balconies bird-free and hygienic",
     altText:
-      "Apartment balcony protected by translucent pigeon safety net with birds deterred on exterior ledge",
+      "Translucent pigeon safety nets installed on apartment balcony and utility duct in Bangalore",
     metaTitle:
       "Pigeon Safety Nets Installation Bangalore | MMR Safety",
     metaDescription:
@@ -955,7 +955,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Floor-to-ceiling translucent polymer netting anchored securely along balcony balustrades, keeping outdoor living spaces completely free of pigeons while preserving panoramic views.",
         image: "/images/services/subservices/pigeon-safety-nets/pn-balcony-safety-nets.jpg",
-        imageAlt: "Balcony Pigeon Safety Nets Installation Bengaluru",
+        imageAlt: "Pigeon safety net installation for apartment balconies in Bangalore keeping areas clean and bird-free",
         suitability: [
           "High-Rise Balconies",
           "Terrace Openings",
@@ -977,7 +977,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Custom-fitted perimeter mesh secured tightly across external window reveals, preventing pigeons from perching on window sills, AC ledges, and frames without obstructing fresh air.",
         image: "/images/services/subservices/pigeon-safety-nets/pn-window-safety-nets.jpg",
-        imageAlt: "Window Pigeon Safety Nets Installation Bengaluru",
+        imageAlt: "Window pigeon protection net installation in Bangalore without blocking airflow",
         suitability: [
           "Sliding & Casement Windows",
           "Bedroom Window Sills",
@@ -999,7 +999,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Heavy-gauge industrial netting engineered to enclose multi-story plumbing shafts, vertical building ducts, and exhaust corridors where pigeons routinely roost and cause severe hygiene issues.",
         image: "/images/services/subservices/pigeon-safety-nets/pn-duct-area-nets.jpg",
-        imageAlt: "Duct Area Pigeon Nets Installation Bengaluru",
+        imageAlt: "Duct area and plumbing shaft pigeon safety net installation in Bangalore apartments",
         suitability: [
           "Internal Plumbing Shafts",
           "Air Exhaust Corridors",
@@ -1021,7 +1021,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Architecturally compliant society-wide pigeon netting installations approved across Bengaluru gated communities and apartment complexes, preserving uniform exterior elevation aesthetics.",
         image: "/images/services/subservices/pigeon-safety-nets/pn-apartment-safety-nets.jpg",
-        imageAlt: "Apartment Pigeon Safety Nets Installation Bengaluru",
+        imageAlt: "Apartment complex pigeon protection netting installed across utility balconies in Bangalore",
         suitability: [
           "Gated Community Societies",
           "High-Rise Apartment Towers",
@@ -1064,9 +1064,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/sports-nets.webp",
     imageMobile: "/images/mobile/sports-nets.webp",
     imageAlt:
-      "Professional outdoor cricket practice turf enclosure with heavy-duty safety sports netting",
+      "Outdoor cricket practice turf enclosure with heavy-duty sports safety nets in Bangalore",
     altText:
-      "Professional outdoor cricket practice turf enclosure with heavy-duty safety sports netting",
+      "High-impact sports nets and cricket practice batting cage installation in Bangalore",
     metaTitle:
       "Sports Nets & Cricket Turf Nets in Bangalore | MMR Safety",
     metaDescription:
@@ -1242,7 +1242,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Large outdoor sports grounds and rooftop turf arenas completely enclosed with high-strength sports netting, tall support structures, and complete 360-degree ball containment.",
         image: "/images/services/subservices/sports-nets/sp-sports-ground-enclosure.jpg",
-        imageAlt: "Sports Ground Enclosure Netting Bengaluru",
+        imageAlt: "Sports ground enclosure netting installation for turf facilities and stadiums in Bangalore",
         suitability: [
           "Commercial Box Cricket Turfs",
           "Rooftop Sports Arenas",
@@ -1264,7 +1264,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Protective sports perimeter netting tailored for modern school grounds and play areas, safeguarding students, classroom windows, and nearby infrastructure.",
         image: "/images/services/subservices/sports-nets/sp-school-sports-nets.jpg",
-        imageAlt: "School Sports Ground Netting Bengaluru",
+        imageAlt: "School sports ground safety net installation for football and cricket grounds in Bangalore",
         suitability: [
           "School Playgrounds",
           "College Athletic Grounds",
@@ -1286,7 +1286,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "High-quality football goal nets and perimeter containment netting for professional stadiums, turf grounds, and schools, featuring lush grass integration and heavy-duty mesh.",
         image: "/images/services/subservices/sports-nets/sp-football-nets.jpg",
-        imageAlt: "Football Goal Nets Installation Bengaluru",
+        imageAlt: "Durable football goal post net and boundary netting installation in Bangalore",
         suitability: [
           "Commercial Futsal Arenas",
           "School Football Grounds",
@@ -1308,7 +1308,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Professional cricket practice net enclosures with dedicated batting pitches, heavy-duty green mesh, and reinforced steel framework for high-impact leather ball practice.",
         image: "/images/services/subservices/sports-nets/sp-cricket-practice-nets.jpg",
-        imageAlt: "Cricket Practice Nets Installation Bengaluru",
+        imageAlt: "Cricket practice nets installation for batting cages and rooftop turfs in Bangalore",
         suitability: [
           "Rooftop Practice Turfs",
           "Cricket Academies",
@@ -1351,9 +1351,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/cloth-hangers.webp",
     imageMobile: "/images/mobile/cloth-hangers.webp",
     imageAlt:
-      "Ceiling-mounted stainless steel pulley cloth drying hanger installed in a modern apartment balcony",
+      "Ceiling-mounted stainless steel pulley cloth drying hanger installation for Bangalore balconies",
     altText:
-      "Ceiling-mounted stainless steel pulley cloth drying hanger installed in a modern apartment balcony",
+      "Ceiling cloth drying hanger system with smooth individual pulleys for Bangalore apartments",
     metaTitle:
       "Ceiling Cloth Drying Hangers in Bangalore | MMR Safety",
     metaDescription:
@@ -1524,7 +1524,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Ceiling-mounted stainless steel drying pipes suspended from high-grade ceiling anchor brackets, keeping laundry elevated to maximize floor space and natural breeze.",
         image: "/images/services/subservices/cloth-hangers/ch-ceiling-mounted-cloth-hangers.jpg",
-        imageAlt: "Ceiling-Mounted Cloth Hangers Installation Bengaluru",
+        imageAlt: "Ceiling-mounted stainless steel cloth drying hanger installation in Bangalore balconies",
         suitability: [
           "Apartment Balconies",
           "Utility Balconies",
@@ -1546,7 +1546,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Precision dual-pulley and high-strength cord system that lets you lower and raise individual drying rods effortlessly to comfortable eye-level height.",
         image: "/images/services/subservices/cloth-hangers/ch-pulley-cloth-hangers.jpg",
-        imageAlt: "Pulley Cloth Hangers Installation Bengaluru",
+        imageAlt: "Pulley operated cloth drying hanger system installed in Bangalore apartment balcony",
         suitability: [
           "Daily Household Laundry",
           "Senior & Child-Friendly Balconies",
@@ -1568,7 +1568,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Fold-flat wall-mounted stainless steel drying frames that extend outward when needed and fold completely flush against exterior or utility walls.",
         image: "/images/services/subservices/cloth-hangers/ch-wall-mounted-cloth-hangers.jpg",
-        imageAlt: "Wall-Mounted Retractable Cloth Hangers Bengaluru",
+        imageAlt: "Wall-mounted foldable stainless steel cloth drying rack in Bangalore",
         suitability: [
           "Utility Service Balconies",
           "Bathroom Drying Areas",
@@ -1590,7 +1590,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Luxury motorized ceiling cloth dryer featuring wireless remote control, integrated LED panel lighting, auto-stop safety sensors, and rapid air circulation.",
         image: "/images/services/subservices/cloth-hangers/ch-automatic-cloth-hangers.jpg",
-        imageAlt: "Automatic Motorized Cloth Hangers Bengaluru",
+        imageAlt: "Remote-controlled motorized ceiling cloth drying hanger in Bangalore",
         suitability: [
           "Luxury High-Rise Apartments",
           "Premium Penthouses & Villas",
@@ -1633,9 +1633,9 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
     imageDesktop: "/images/desktop/bird-spikes.webp",
     imageMobile: "/images/mobile/bird-spikes.webp",
     imageAlt:
-      "Close-up of stainless steel anti-perch bird spikes installed on building parapet wall ledge",
+      "Stainless steel anti-perch bird spikes installed along apartment parapet wall ledge in Bangalore",
     altText:
-      "Close-up of stainless steel anti-perch bird spikes installed on building parapet wall ledge",
+      "Humane stainless steel bird spikes mounted on window sills and AC ledges in Bangalore",
     metaTitle:
       "Stainless Steel Bird Spikes in Bangalore | MMR Safety",
     metaDescription:
@@ -1811,7 +1811,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Marine-grade 304 stainless steel spike wires bonded to UV-stabilized polymer bases, providing maximum durability against harsh sun and bird pressure.",
         image: "/images/projects/project-bird-spikes.jpg",
-        imageAlt: "Stainless steel bird spikes on building parapet",
+        imageAlt: "Stainless steel anti-perch bird spikes installed on building parapet wall ledge in Bangalore",
         suitability: [
           "Building Parapet Walls",
           "Window Sills",
@@ -1833,7 +1833,7 @@ export const servicesDetailData: Record<string, ServiceDetail> = {
         description:
           "Segmented flexible polycarbonate bases that conform to curved parapets, architectural cornices, and narrow window sills with non-destructive adhesive mounting.",
         image: "/images/details/detail-spikes-base.jpg",
-        imageAlt: "Transparent polycarbonate bird spikes installation",
+        imageAlt: "Polycarbonate base bird spike strips installed on window sills and AC ledges in Bangalore",
         suitability: [
           "Curved Ledges",
           "Sunshades (Chajjas)",
