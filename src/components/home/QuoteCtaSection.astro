@@ -297,6 +297,7 @@ import { siteConfig } from "@data/siteConfig";
       }
 
       const waUrl = `https://wa.me/916304433505?text=${encodeURIComponent(text)}`;
+      (window as Window & { gtag_report_conversion?: (url?: string) => boolean }).gtag_report_conversion?.();
       window.open(waUrl, "_blank");
     });
   }

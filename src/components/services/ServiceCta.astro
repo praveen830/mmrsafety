@@ -145,6 +145,9 @@ const { name, slug } = Astro.props;
       
       const text = `Hello MMR Safety, I would like to request a Free Site Visit & Measurement in Bengaluru.\n\n👤 Name: ${nameVal}\n📞 Phone: +91 ${phoneVal}\n📍 Locality/Area: ${locVal}\n🛠️ Service: ${serviceName}\n\nPlease let me know the available time slots for inspection.`;
       const waUrl = `https://wa.me/916304433505?text=${encodeURIComponent(text)}`;
+      if (typeof window.gtag_report_conversion === "function") {
+        window.gtag_report_conversion();
+      }
       window.open(waUrl, "_blank");
     });
   }

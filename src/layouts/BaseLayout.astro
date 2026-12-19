@@ -29,12 +29,55 @@ const canonicalURL = new URL(
 <!doctype html>
 <html lang="en" dir="ltr">
   <head>
-    <!-- Google Tag Manager -->
+    <!-- Google Tag Manager & Google Ads Tag (gtag.js) -->
     <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-5C58KVM5"></script>
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=AW-18596559277"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('config', 'AW-18596559277');
+    </script>
+
+    <!-- Event snippet for Contact conversion page -->
+    <script is:inline>
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18596559277/iHQQCOGy8s8dEK3zw6NF',
+            'transport_type': 'beacon',
+            'event_callback': callback
+        });
+        return false;
+      }
+
+      if (!window.__mmrConversionTrackingBound) {
+        window.__mmrConversionTrackingBound = true;
+        document.addEventListener('click', function (e) {
+          if (e.defaultPrevented) return;
+          var el = e.target && e.target.nodeType === 1 ? e.target : (e.target && e.target.parentElement);
+          var link = el && el.closest
+            ? el.closest('a[href^="tel:"], a[href*="wa.me"], a[href*="api.whatsapp.com"]')
+            : null;
+          if (!link) return;
+          if (
+            link.hasAttribute('data-open-site-visit-modal') &&
+            document.getElementById('free-site-visit-modal')
+          ) {
+            return;
+          }
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18596559277/iHQQCOGy8s8dEK3zw6NF',
+              'transport_type': 'beacon'
+            });
+          }
+        });
+      }
     </script>
 
     <meta charset="utf-8" />

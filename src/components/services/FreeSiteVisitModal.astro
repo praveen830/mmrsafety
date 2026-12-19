@@ -229,7 +229,7 @@ const { defaultService = "Invisible Grills" } = Astro.props;
 
         const text = `Hello MMR Safety, I would like to request a Free Site Visit & Measurement in Bengaluru.\n\n👤 Name: ${name}\n📞 Phone: +91 ${phone}\n📍 Locality/Society: ${locality}\n🛠️ Service Needed: ${service}\n\nPlease confirm an available inspection time slot.`;
         const waUrl = `https://wa.me/916304433505?text=${encodeURIComponent(text)}`;
-        
+        (window as Window & { gtag_report_conversion?: (url?: string) => boolean }).gtag_report_conversion?.();
         window.open(waUrl, "_blank");
         closeModal();
       });

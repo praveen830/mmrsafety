@@ -468,6 +468,7 @@ const contactSchema = {
           msg += `\nPlease let me know your available schedule. Thank you!`;
 
           const waUrl = `https://wa.me/916304433505?text=${encodeURIComponent(msg)}`;
+          (window as Window & { gtag_report_conversion?: (url?: string) => boolean }).gtag_report_conversion?.();
           window.open(waUrl, "_blank");
         });
       }
@@ -490,6 +491,7 @@ const contactSchema = {
           body += `\nPlease confirm an available schedule slot.\n\nBest regards,\n${data.name}`;
 
           const mailtoUrl = `mailto:mmrsafetyntes@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          (window as Window & { gtag_report_conversion?: (url?: string) => boolean }).gtag_report_conversion?.();
           window.location.href = mailtoUrl;
         });
       }
